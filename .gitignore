@@ -50,3 +50,4 @@ cypress/reports
 django-queries-results.html
 
 !.env.template
+config.bat
